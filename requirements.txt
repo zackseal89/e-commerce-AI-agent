@@ -1,0 +1,5 @@
+google-adk
+openpyxl
+python-dotenv
+supabase
+
